@@ -1,0 +1,55 @@
+/* ==========================================================================
+   디자인 토큰 — 색·간격·글꼴은 여기 한 곳에서만 관리해요.
+   값은 앱(youngmin-pkr/moodi)의 style.css / app.js 기준이고,
+   접근성(AA) 때문에 조정한 값은 주석으로 표시했어요.
+   ========================================================================== */
+:root {
+  /* Brand */
+  --color-primary: #7c61ce; /* 앱 --btn : 흰 글씨 4.71:1 */
+  --color-primary-text: #6246b8; /* 보라 "글씨"용. 앱 보라(#7c61ce)는 배경 위 4.44:1 이라 살짝 진하게 */
+  --color-primary-soft: #eee7f8; /* 앱 --soft */
+  --color-primary-line: #e9e0f7; /* 앱 --line */
+
+  /* Surface */
+  --color-bg: #faf7ff;
+  --color-card: #ffffff;
+  --color-glow: #eee1ff;
+
+  /* Text */
+  --color-text: #302743; /* 앱 --ink */
+  --color-text-muted: #6b5f85; /* 앱 --muted(#8d80a5)는 3.44:1 이라 AA 맞춰 진하게 → 5.5:1 */
+
+  /* Emotions (앱과 동일) */
+  --emotion-happy: #ffdc7d;
+  --emotion-calm: #a1d9cd;
+  --emotion-sad: #a9cef3;
+  --emotion-angry: #f2a1a5;
+  --emotion-anxious: #c8b5e9;
+  --emotion-tired: #c3bdd6;
+
+  /* Type */
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+    'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+
+  /* Radius / shadow */
+  --radius-sm: 14px;
+  --radius-md: 18px; /* 앱 버튼 */
+  --radius-lg: 25px; /* 앱 히어로 카드 */
+  --shadow-card: 0 10px 30px rgb(98 70 184 / 0.1);
+  --shadow-phone: 0 40px 80px -20px rgb(98 70 184 / 0.35), 0 12px 24px rgb(48 39 67 / 0.12);
+
+  /* Layout */
+  --container: 1120px;
+  --gutter: 20px;
+  --header-h: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: 32px;
+    --header-h: 72px;
+  }
+}

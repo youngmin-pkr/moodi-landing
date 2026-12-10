@@ -1,0 +1,207 @@
+/* 390 x 844 고정 캔버스. 크기는 PhoneMockup 이 축소해요. 장식용 화면이라 대비 기준에서 제외(aria-hidden). */
+.home {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  padding: 56px 24px 0;
+  background: #faf7ff;
+  color: #302743;
+  font-family: var(--font-sans);
+  line-height: 1.4;
+  overflow: hidden;
+}
+.top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #7c61ce;
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: 0.5px;
+}
+.brandMark {
+  width: 36px;
+  height: 36px;
+}
+.date {
+  font-size: 14px;
+  color: #8d80a5;
+  margin: 0;
+}
+.title {
+  margin: 10px 0 16px;
+  font-size: 29px;
+  line-height: 1.35;
+  letter-spacing: -1px;
+  font-weight: 850;
+}
+.banner {
+  position: relative;
+  height: 214px;
+  border-radius: 25px;
+  padding: 28px 20px 20px;
+  color: #fff;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 85% 15%, #cab4ec77, transparent 50%), linear-gradient(130deg, #7756bb, #a08bd6);
+}
+.banner::before {
+  content: '';
+  position: absolute;
+  width: 260px;
+  height: 170px;
+  right: -80px;
+  top: 0;
+  background: linear-gradient(90deg, transparent, #eadcff55);
+  transform: rotate(-30deg);
+}
+.bannerSmall {
+  position: relative;
+  margin: 0;
+  font-size: 12px;
+  color: #f0e8ff;
+}
+.bannerTitle {
+  position: relative;
+  margin: 10px 0 0;
+  font-size: 24px;
+  line-height: 1.5;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+.bannerMascot {
+  position: absolute;
+  right: 9px;
+  bottom: 11px;
+  width: 135px;
+  height: 126px;
+  filter: drop-shadow(0 10px 10px #563e9822);
+}
+.bannerCta {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+.h2 {
+  margin: 24px 0 14px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.6px;
+}
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  text-align: center;
+  font-size: 12px;
+  color: #8d80a5;
+}
+.dayCell {
+  margin-top: 6px;
+  display: grid;
+  place-items: center;
+  height: 50px;
+  border: 1px solid transparent;
+  border-radius: 40px;
+}
+.today .dayCell {
+  border-color: #7c61ce;
+}
+.today {
+  color: #302743;
+  font-weight: 700;
+}
+.dayMascot {
+  width: 36px;
+  height: 36px;
+}
+.empty {
+  width: 30px;
+  height: 26px;
+  border: 1.5px dashed #d8cfe3;
+  border-radius: 14px;
+}
+.rowTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.rowTitle span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #7c61ce;
+}
+.record {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 14px;
+  min-height: 100px;
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid #e9e0f7;
+}
+.recordMascot {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+}
+.recordMeta {
+  margin: 0;
+  font-size: 12px;
+  color: #8d80a5;
+}
+.recordMeta b {
+  margin-left: 5px;
+  padding: 3px 7px;
+  border-radius: 12px;
+  background: #fff2ca;
+  color: #ad8634;
+  font-size: 10px;
+}
+.recordTitle {
+  margin: 7px 0 4px;
+  font-size: 16px;
+  font-weight: 800;
+}
+.recordBody {
+  margin: 0;
+  font-size: 13px;
+  color: #8d80a5;
+}
+.tabbar {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 85px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background: #fffffff5;
+  border-top: 1px solid #e9e0f7;
+  font-size: 10px;
+  color: #a69ab8;
+}
+.tabOn {
+  color: #7c61ce;
+  font-weight: 700;
+}
+.add {
+  margin-top: -11px;
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+  background: #7c61ce;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  line-height: 1;
+}

@@ -1,0 +1,137 @@
+.hero {
+  position: relative;
+  padding: calc(var(--header-h) + 36px) 0 64px;
+  overflow-x: clip; /* 떠다니는 구름이 가로 스크롤을 만들지 않게 */
+  background: radial-gradient(60% 55% at 85% 25%, rgb(238 225 255 / 0.9), transparent 70%), var(--color-bg);
+}
+
+.inner {
+  display: grid;
+  gap: 48px;
+  align-items: center;
+}
+
+.copy {
+  text-align: center;
+}
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-text);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.title {
+  font-size: clamp(2.125rem, 8.5vw, 3.75rem);
+  line-height: 1.22;
+  font-weight: 850;
+  letter-spacing: -0.035em;
+}
+.sub {
+  max-width: 30em;
+  margin: 20px auto 32px;
+  font-size: clamp(1rem, 3.6vw, 1.1875rem);
+  color: var(--color-text-muted);
+}
+.cta {
+  min-width: 200px;
+}
+
+/* ----- 목업 + 떠다니는 구름 ----- */
+.visual {
+  --phone-w: min(268px, 68vw);
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+}
+.glow {
+  position: absolute;
+  width: 120%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(124 97 206 / 0.22), transparent);
+  filter: blur(10px);
+}
+.visual > :last-child {
+  position: relative;
+  z-index: 1;
+}
+
+.floaters {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+.floater {
+  position: absolute;
+  width: 56px;
+  animation: float 7s ease-in-out infinite;
+  animation-delay: calc(var(--i) * -1.3s);
+  filter: drop-shadow(0 8px 10px rgb(98 70 184 / 0.18));
+}
+.floaterSvg {
+  width: 100%;
+  height: auto;
+}
+/* 6개의 위치: 폰 가장자리(--phone-w 기준)에 걸쳐서, 화면 내용은 가리지 않게 */
+.floater { --edge: calc(50% + var(--phone-w) / 2 - 14px); }
+.floater:nth-child(1) { right: var(--edge); top: 6%; width: 56px; }
+.floater:nth-child(2) { left: var(--edge);  top: 0;   width: 48px; animation-duration: 8.5s; }
+.floater:nth-child(3) { right: calc(var(--edge) + 6px); top: 44%; width: 46px; animation-duration: 9.5s; }
+.floater:nth-child(4) { left: var(--edge);  top: 38%; width: 60px; animation-duration: 7.5s; }
+.floater:nth-child(5) { right: var(--edge); bottom: 8%; width: 50px; animation-duration: 8s; }
+.floater:nth-child(6) { left: calc(var(--edge) + 4px); bottom: 2%; width: 46px; animation-duration: 9s; }
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(3deg);
+  }
+}
+
+/* ----- ≥768px: 좌우 2단 ----- */
+@media (min-width: 768px) {
+  .hero {
+    padding: calc(var(--header-h) + 48px) 0 88px;
+    min-height: min(100svh, 860px);
+    display: flex;
+    align-items: center;
+  }
+  .inner {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 32px;
+  }
+  .copy {
+    text-align: left;
+  }
+  .title {
+    font-size: clamp(2.5rem, 5.2vw, 3.75rem);
+  }
+  .sub {
+    margin-left: 0;
+  }
+  .visual {
+    --phone-w: clamp(260px, 32vw, 320px);
+  }
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    gap: 64px;
+  }
+  .visual {
+    --phone-w: 330px;
+  }
+  .floater:nth-child(1) { width: 76px; }
+  .floater:nth-child(4) { width: 80px; }
+  .floater:nth-child(2),
+  .floater:nth-child(6) { width: 60px; }
+}
