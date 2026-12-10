@@ -1,0 +1,35 @@
+.band { background: var(--color-primary-soft); }
+.inner { display: grid; gap: 40px; align-items: center; }
+.panel { text-align: center; }
+.chips {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 28px;
+}
+.chip {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 56px; padding: 6px 14px;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid transparent;
+  font-weight: 750; font-size: 1rem;
+  box-shadow: 0 2px 8px rgb(98 70 184 / 0.08);
+  transition: transform 0.2s var(--ease-out), background-color 0.25s, border-color 0.25s;
+}
+.chip:hover { transform: translateY(-2px); }
+.chip[aria-pressed='true'] { background: var(--tint); border-color: var(--color-primary-text); }
+.chipMascot { width: 36px; height: 34px; }
+.live { margin-top: 20px; min-height: 3.4em; color: var(--color-text-muted); font-size: 0.9375rem; }
+.visual { display: grid; place-items: center; --phone-w: min(250px, 66vw); }
+
+@media (min-width: 768px) {
+  .inner { grid-template-columns: 1fr 1fr; gap: 48px; }
+  .panel { text-align: left; }
+  .chips { grid-template-columns: repeat(3, 1fr); }
+  .visual { --phone-w: 280px; }
+}
+@media (min-width: 1024px) {
+  .inner { gap: 96px; }
+  .visual { --phone-w: 300px; }
+}

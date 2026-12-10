@@ -1,0 +1,72 @@
+.band {
+  background: linear-gradient(180deg, #fff 0%, var(--color-bg) 100%);
+}
+.steps {
+  display: grid;
+  gap: 16px;
+  counter-reset: none;
+}
+.step {
+  padding: 28px 24px 32px;
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+  border: 1px solid var(--color-primary-line);
+}
+.visual {
+  display: grid;
+  place-items: center;
+  height: 120px;
+  margin-bottom: 24px;
+  border-radius: var(--radius-md);
+  background: var(--color-card);
+  box-shadow: inset 0 0 0 1px var(--color-primary-line);
+}
+.num {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-primary-text);
+  font-size: 0.9375rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.title {
+  font-size: 1.375rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.desc {
+  margin-top: 8px;
+  color: var(--color-text-muted);
+}
+
+/* 1단계: 감정 선택 */
+.vChips { display: flex; gap: 10px; }
+.vChips span {
+  display: grid; place-items: center;
+  width: 62px; height: 62px;
+  border-radius: 18px;
+  border: 1px solid var(--color-primary-line);
+  background: #fff;
+}
+.vChips .on { background: #fff5d9; border-color: var(--color-primary); }
+.vMascot { width: 44px; height: 42px; }
+
+/* 2단계: 글쓰기 */
+.vNote { display: grid; gap: 10px; width: 70%; }
+.vNote i { display: block; height: 10px; border-radius: 6px; background: var(--color-primary-soft); }
+.caret { position: relative; }
+.caret::after {
+  content: ''; position: absolute; right: -8px; top: -3px;
+  width: 2px; height: 16px; background: var(--color-primary);
+  animation: blink 1.1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* 3단계: 돌아보기 */
+.vBars { display: flex; align-items: flex-end; gap: 10px; height: 70px; }
+.vBars i { display: block; width: 22px; border-radius: 7px 7px 0 0; }
+
+@media (min-width: 768px) {
+  .steps { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .step { padding: 32px 28px 36px; }
+}

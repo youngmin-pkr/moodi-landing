@@ -1,5 +1,8 @@
 import Header from './components/Header'
 import Hero from './components/Hero'
+import Empathy from './components/Empathy'
+import HowTo from './components/HowTo'
+import MoodTry from './components/MoodTry'
 
 export default function App() {
   return (
@@ -10,7 +13,10 @@ export default function App() {
       <Header />
       <main id="main">
         <Hero />
-        {/* [2] 공감 → [3] 사용 방법 → [4] 미니 체험 → [5] 통계 → [6] 만든 이야기 → [7] FAQ → [8] CTA : 다음 단계에서 추가 */}
+        <Empathy />
+        <HowTo />
+        <MoodTry />
+        {/* [5] 통계 → [6] 만든 이야기 → [7] FAQ → [8] CTA : 다음 단계에서 추가 */}
       </main>
     </>
   )
