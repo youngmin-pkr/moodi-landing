@@ -7,7 +7,7 @@ export default function Story() {
   return (
     <section className={`section ${styles.band}`} id="story" aria-labelledby="story-title">
       <div className="container">
-        <Reveal className={styles.card}>
+        <Reveal className={styles.card} variant="scale">
           <Mascot index={8} className={styles.mascot} />
           <span className="section-kicker">만든 이야기</span>
           <h2 id="story-title" className="section-title">무디를 만든 이유</h2>

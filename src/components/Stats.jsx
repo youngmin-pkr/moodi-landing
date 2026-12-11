@@ -3,12 +3,14 @@ import { LANDING_EMOTIONS } from '../data/emotions'
 import { PERIODS, STATS } from '../data/stats'
 import PhoneMockup from './PhoneMockup'
 import Reveal from './Reveal'
+import useReveal from '../hooks/useReveal'
 import StatsScreen from './StatsScreen'
 import styles from './Stats.module.css'
 
 export default function Stats() {
   const [period, setPeriod] = useState('week')
   const tabRefs = useRef({})
+  const [phoneRef, ready] = useReveal() // 폰이 보이면 막대가 자라나요
   const d = STATS[period]
   const total = d.counts.reduce((a, b) => a + b, 0)
   const max = Math.max(...d.counts)
@@ -34,7 +36,7 @@ export default function Stats() {
   return (
     <section className="section" id="stats" aria-labelledby="stats-title">
       <div className={`container ${styles.inner}`}>
-        <Reveal className={styles.panel}>
+        <Reveal className={styles.panel} variant="left">
           <span className="section-kicker">통계</span>
           <h2 id="stats-title" className="section-title">
             기록이 쌓이면,
@@ -75,10 +77,12 @@ export default function Stats() {
           </div>
         </Reveal>
 
-        <Reveal className={styles.visual} delay={120}>
-          <PhoneMockup label={summary}>
-            <StatsScreen period={period} />
-          </PhoneMockup>
+        <Reveal className={styles.visual} variant="right" delay={120}>
+          <div ref={phoneRef}>
+            <PhoneMockup label={summary}>
+              <StatsScreen period={period} ready={ready} />
+            </PhoneMockup>
+          </div>
         </Reveal>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import Header from './components/Header'
+import ScrollProgress from './components/ScrollProgress'
 import Hero from './components/Hero'
 import Empathy from './components/Empathy'
 import HowTo from './components/HowTo'
@@ -15,6 +16,7 @@ export default function App() {
       <a className="skip-link" href="#main">
         본문 바로가기
       </a>
+      <ScrollProgress />
       <Header />
       <main id="main">
         <Hero />

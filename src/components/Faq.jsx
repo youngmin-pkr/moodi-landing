@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Reveal from './Reveal'
+import Stagger from './Stagger'
 import styles from './Faq.module.css'
 
 // 답변은 앱 코드(app.js)와 README 에서 확인한 사실만 적었어요.
@@ -32,7 +33,7 @@ export default function Faq() {
           <span className="section-kicker">FAQ</span>
           <h2 id="faq-title" className="section-title">자주 묻는 질문</h2>
         </Reveal>
-        <Reveal className={styles.list}>
+        <Stagger className={styles.list} step={110}>
           {ITEMS.map((it, i) => {
             const isOpen = open === i
             return (
@@ -58,7 +59,7 @@ export default function Faq() {
               </div>
             )
           })}
-        </Reveal>
+        </Stagger>
       </div>
     </section>
   )

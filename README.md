@@ -1,4 +1,4 @@
-# Moody 랜딩페이지
+# MOODI 랜딩페이지
 
 감정 일기 앱 **무디(MOODI)** 를 소개하는 랜딩페이지예요. (포트폴리오 프로젝트)
 앱 저장소: [youngmin-pkr/moodi](https://github.com/youngmin-pkr/moodi)

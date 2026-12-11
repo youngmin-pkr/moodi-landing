@@ -1,5 +1,5 @@
 // 한 곳에서 관리하는 사이트 설정
-export const BRAND = 'Moody'
+export const BRAND = 'MOODI'
 
 // "무디 시작하기" 버튼이 모두 이 주소로 연결돼요.
 // TODO: 앱 배포 주소가 정해지면 교체하세요. (현재: 앱 README에 적힌 주소. 소유자 로그인이 필요해 방문자는 못 열 수 있어요.)

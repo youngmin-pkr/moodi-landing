@@ -14,6 +14,7 @@
 .copy {
   text-align: center;
 }
+.copy > * + * { margin-top: 0; }
 .eyebrow {
   display: inline-block;
   margin-bottom: 16px;
@@ -56,7 +57,14 @@
   background: radial-gradient(closest-side, rgb(124 97 206 / 0.22), transparent);
   filter: blur(10px);
 }
-.visual > :last-child {
+.stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  transform: translateY(var(--py, 0px));
+}
+.stage > :last-child {
   position: relative;
   z-index: 1;
 }

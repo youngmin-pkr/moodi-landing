@@ -6,7 +6,7 @@ import styles from './StatsScreen.module.css'
 const LABEL = { week: '주간', month: '월간', year: '연간' }
 
 /** 앱 '감정 통계' 화면(390x844)을 예시값으로 다시 그린 임시 화면이에요. */
-export default function StatsScreen({ period }) {
+export default function StatsScreen({ period, ready = true }) {
   const d = STATS[period]
   const total = d.counts.reduce((a, b) => a + b, 0)
   const max = Math.max(...d.counts)
@@ -55,7 +55,7 @@ export default function StatsScreen({ period }) {
         {bars.map((b) => (
           <div key={b.label} className={styles.col}>
             <span>{b.n}</span>
-            <i style={{ height: `${Math.max(2, (b.n / peak) * 95)}px`, background: b.color }} />
+            <i style={{ height: `${ready ? Math.max(2, (b.n / peak) * 95) : 2}px`, background: b.color }} />
             <small>{b.label}</small>
           </div>
         ))}
