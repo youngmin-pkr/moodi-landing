@@ -30,7 +30,7 @@
 }
 .date {
   font-size: 14px;
-  color: #8d80a5;
+  color: #6b5f85;
   margin: 0;
 }
 .title {
@@ -101,7 +101,7 @@
   gap: 5px;
   text-align: center;
   font-size: 12px;
-  color: #8d80a5;
+  color: #6b5f85;
 }
 .dayCell {
   margin-top: 6px;
@@ -156,7 +156,7 @@
 .recordMeta {
   margin: 0;
   font-size: 12px;
-  color: #8d80a5;
+  color: #6b5f85;
 }
 .recordMeta b {
   margin-left: 5px;
@@ -174,7 +174,7 @@
 .recordBody {
   margin: 0;
   font-size: 13px;
-  color: #8d80a5;
+  color: #6b5f85;
 }
 .tabbar {
   position: absolute;

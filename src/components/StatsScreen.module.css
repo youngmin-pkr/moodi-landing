@@ -1,0 +1,37 @@
+.screen {
+  width: 390px; height: 844px; padding: 64px 24px 0;
+  background: #faf7ff; color: #302743; font-family: var(--font-sans); line-height: 1.4; overflow: hidden;
+}
+.header { margin: 0 0 24px; text-align: center; font-size: 19px; font-weight: 800; }
+.tabs { display: flex; gap: 3px; padding: 4px; border-radius: 14px; background: #eee7f8; }
+.tabs span { flex: 1; padding: 10px; border-radius: 11px; text-align: center; font-size: 14px; color: #6b5f85; }
+.tabs .on { background: #fff; color: #6246b8; font-weight: 800; }
+.period { margin: 20px 0 0; text-align: center; font-size: 17px; font-weight: 800; }
+.count { margin: 4px 0 0; text-align: center; font-size: 13px; color: #6b5f85; }
+.banner {
+  display: flex; align-items: center; gap: 16px; margin-top: 18px; padding: 18px;
+  border-radius: 23px; background: linear-gradient(120deg, #ecdfff, #d9caf1);
+}
+.bannerMascot { width: 72px; height: 72px; flex-shrink: 0; }
+.banner small { font-size: 11px; color: #4a4060; }
+.banner h3 { margin: 2px 0 4px; font-size: 22px; font-weight: 850; }
+.banner p { margin: 0; font-size: 12px; color: #4a4060; }
+.h { margin: 26px 0 0; font-size: 20px; font-weight: 800; letter-spacing: -0.6px; }
+.chart {
+  display: flex; align-items: flex-end; gap: 9px; height: 145px; margin-bottom: 38px;
+  padding: 20px 5px 0; border-bottom: 1px solid #e9e0f7;
+}
+.col { position: relative; flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-width: 0; }
+.col span { margin-bottom: 4px; font-size: 10px; color: #6b5f85; }
+.col i { display: block; width: 80%; border-radius: 6px 6px 0 0; transition: height 0.5s var(--ease-out); }
+.col small { position: absolute; bottom: -23px; font-size: 10px; white-space: nowrap; }
+.h2 { margin: 0 0 14px; font-size: 20px; font-weight: 800; letter-spacing: -0.6px; }
+.ratio { display: flex; align-items: center; gap: 24px; }
+.donut { display: grid; place-items: center; flex-shrink: 0; width: 112px; height: 112px; border-radius: 50%; }
+.donut > div { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 78px; height: 78px; border-radius: 50%; background: #faf7ff; }
+.donut b { font-size: 26px; }
+.donut small { font-size: 10px; }
+.legend { flex: 1; margin: 0; padding: 0; list-style: none; }
+.legend li { display: flex; align-items: center; gap: 7px; padding: 4px 0; font-size: 12px; }
+.legend span { width: 8px; height: 8px; border-radius: 50%; }
+.legend b { margin-left: auto; }

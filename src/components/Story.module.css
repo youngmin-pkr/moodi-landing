@@ -1,0 +1,14 @@
+.band { background: var(--color-primary-soft); }
+.card {
+  max-width: 760px; margin-inline: auto; padding: 40px 24px 36px;
+  border-radius: 32px; background: var(--color-card); text-align: center;
+  box-shadow: var(--shadow-card);
+}
+.mascot { width: 88px; height: 80px; margin: 0 auto 12px; }
+.quote { margin: 32px 0 0; display: grid; gap: 18px; font-size: 1.0625rem; line-height: 1.85; }
+.quote p { color: var(--color-text); }
+.sign { margin-top: 8px; font-weight: 800; color: var(--color-primary-text); }
+@media (min-width: 768px) {
+  .card { padding: 64px 64px 56px; }
+  .quote { font-size: 1.1875rem; }
+}

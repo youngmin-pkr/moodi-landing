@@ -1,0 +1,18 @@
+.section { padding-top: 24px; }
+.card {
+  padding: 48px 16px 56px; border-radius: 36px; text-align: center; color: #fff;
+  background: radial-gradient(ellipse at 85% 10%, rgb(202 180 236 / 0.45), transparent 55%), linear-gradient(130deg, #5f45b5, #7c61ce);
+  overflow: hidden;
+}
+.clouds { display: flex; justify-content: center; gap: 6px; margin-bottom: 20px; }
+.cloud { width: 40px; height: 37px; filter: drop-shadow(0 6px 8px rgb(30 20 70 / 0.25)); }
+.title { font-size: clamp(1.625rem, 5.6vw, 2.625rem); font-weight: 850; line-height: 1.3; letter-spacing: -0.03em; }
+/* 보라 배경 위에서는 버튼을 흰색으로 */
+.btn { margin-top: 32px; background: #fff; color: var(--color-primary-text); box-shadow: 0 10px 24px -8px rgb(20 10 60 / 0.5); }
+.btn:hover { background: #f3edff; }
+.btn:focus-visible { outline-color: #fff; }
+@media (min-width: 768px) {
+  .card { padding: 80px 48px 88px; }
+  .clouds { gap: 10px; }
+  .cloud { width: 64px; height: 58px; }
+}
